@@ -38,10 +38,10 @@ export default function Menu() {
       {/* Header */}
       <section className="py-16 bg-background">
         <div className="container text-center fade-in">
-          <h1 className="font-serif text-5xl md:text-6xl font-bold text-foreground mb-4">
+          <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-foreground mb-4">
             Our Menu
           </h1>
-          <p className="font-sans text-lg text-foreground/70 max-w-2xl mx-auto">
+          <p className="font-sans text-sm sm:text-base md:text-lg text-foreground/70 max-w-2xl mx-auto px-4">
             Discover our carefully curated selection of handcrafted desserts and premium coffee.
           </p>
         </div>
@@ -50,12 +50,12 @@ export default function Menu() {
       {/* Category Filter */}
       <section className="py-12 bg-foreground/5 sticky top-16 z-40">
         <div className="container">
-          <div className="flex flex-wrap gap-3 justify-center">
+          <div className="flex flex-wrap gap-2 sm:gap-3 justify-center px-2">
             {categories.map((cat) => (
               <Button
                 key={cat}
                 onClick={() => setSelectedCategory(cat)}
-                className={`font-sans font-semibold capitalize transition-all ${
+                className={`font-sans font-semibold capitalize transition-all text-xs sm:text-sm ${
                   selectedCategory === cat
                     ? 'bg-[#B08F7A] text-white'
                     : 'bg-[#FDFBF8] border border-[#E6D2B9] text-[#5F3F1B] hover:bg-[#F5EFE6]'
@@ -71,26 +71,26 @@ export default function Menu() {
       {/* Menu Items Grid */}
       <section className="py-20 bg-[#FDFBF8]">
         <div className="container">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-8 px-2 md:px-0">
             {filteredItems.map((item, idx) => (
               <div
                 key={item.id}
-                className="fade-in-up p-6 rounded-xl border border-[#E6D2B9] bg-white hover:border-[#B08F7A] hover:shadow-lg transition-all hover-lift"
+                className="fade-in-up p-4 sm:p-6 rounded-xl border border-[#E6D2B9] bg-white hover:border-[#B08F7A] hover:shadow-lg transition-all hover-lift"
                 style={{ animationDelay: `${idx * 50}ms` }}
               >
                 <div className="flex justify-between items-start mb-3">
-                  <h3 className="font-serif text-xl font-semibold text-[#5F3F1B] flex-1">
+                  <h3 className="font-serif text-lg sm:text-xl font-semibold text-[#5F3F1B] flex-1">
                     {item.name}
                   </h3>
-                  <span className="font-serif text-lg font-bold text-[#B08F7A] ml-2 whitespace-nowrap">
+                  <span className="font-serif text-base sm:text-lg font-bold text-[#B08F7A] ml-2 whitespace-nowrap text-sm">
                     ${item.price.toFixed(2)}
                   </span>
                 </div>
-                <p className="font-sans text-[#795138] mb-4">
+                <p className="font-sans text-sm sm:text-base text-[#795138] mb-4">
                   {item.description}
                 </p>
                 <Button
-                  className="w-full bg-[#B08F7A] text-white hover:bg-[#9B7A68] border-0 font-sans font-semibold transition-all"
+                  className="w-full bg-[#B08F7A] text-white hover:bg-[#9B7A68] border-0 font-sans font-semibold transition-all text-sm sm:text-base py-2 sm:py-3"
                 >
                   Add to Order
                 </Button>
