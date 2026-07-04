@@ -29,8 +29,8 @@ export default function Home() {
           <div className="absolute inset-0 bg-gradient-to-r from-[#F5EFE6]/95 via-[#F5EFE6]/85 to-[#E6D2B9]/70"></div>
         </div>
 
-        <div className="relative container z-10 max-w-3xl px-4 pt-20 md:pt-0">
-          <div className="fade-in-up text-center space-y-8">
+        <div className="relative container z-10 max-w-3xl px-4 pt-12 md:pt-0">
+          <div className="fade-in-up text-center space-y-6 md:space-y-8">
             <div className="inline-block px-4 py-2 bg-[#E6D2B9]/30 border border-[#B08F7A] rounded-full mb-4">
               <p className="font-sans text-xs md:text-sm font-semibold text-[#795138] tracking-wide">
                 HANDCRAFTED EXCELLENCE
@@ -41,13 +41,13 @@ export default function Home() {
               Every Dessert Tells a Story
             </h1>
             
-            <div className="w-16 h-1 bg-gradient-to-r from-[#B08F7A] via-[#E6D2B9] to-[#B08F7A] mx-auto mb-6"></div>
+            <div className="w-16 h-1 bg-gradient-to-r from-[#B08F7A] via-[#E6D2B9] to-[#B08F7A] mx-auto mb-4 md:mb-6"></div>
             
-            <p className="font-sans text-sm sm:text-base md:text-lg text-[#795138] mb-10 leading-relaxed max-w-2xl mx-auto">
+            <p className="font-sans text-sm sm:text-base md:text-lg text-[#795138] mb-6 md:mb-10 leading-relaxed max-w-2xl mx-auto">
               Handcrafted desserts made with love, fresh ingredients, and generations of family recipes. Each creation is designed to make your moments sweeter.
             </p>
             
-            <div className="flex gap-3 flex-wrap justify-center pt-4 flex-col sm:flex-row">
+            <div className="flex gap-3 flex-wrap justify-center pt-2 md:pt-4 flex-col sm:flex-row">
               <Button
                 asChild
                 className="bg-[#B08F7A] hover:bg-[#9B7A68] text-white font-sans font-semibold px-6 py-3 sm:px-10 sm:py-4 text-sm sm:text-base rounded-lg hover-lift shadow-lg hover:shadow-xl transition-all"
