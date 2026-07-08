@@ -2,28 +2,28 @@ export default function About() {
   return (
     <div className="w-full">
       {/* Hero Section */}
-      <section className="py-20 bg-background">
+      <section className="py-20 bg-[#F0F7F4]">
         <div className="container max-w-3xl text-center fade-in">
-          <h1 className="font-serif text-5xl md:text-6xl font-bold text-foreground mb-6">
+          <h1 className="font-serif text-5xl md:text-6xl font-bold text-[#5F3F1B] mb-6">
             Our Story
           </h1>
-          <p className="font-sans text-lg text-foreground/70">
+          <p className="font-sans text-lg text-[#5F3F1B]/70">
             A tale of passion, family recipes, and the joy of creating sweet moments.
           </p>
         </div>
       </section>
 
       {/* Story Section */}
-      <section className="py-20 bg-foreground/5">
+      <section className="py-20 bg-[#E8F3ED]">
         <div className="container max-w-3xl">
           <div className="fade-in-up space-y-6">
-            <p className="font-sans text-lg text-foreground/80 leading-relaxed">
+            <p className="font-sans text-lg text-[#5F3F1B]/80 leading-relaxed">
               Rosaville Desserts began as a dream in a small kitchen, where generations of family recipes came to life. What started as a passion for creating beautiful, delicious desserts has blossomed into a beloved community gathering place.
             </p>
-            <p className="font-sans text-lg text-foreground/80 leading-relaxed">
+            <p className="font-sans text-lg text-[#5F3F1B]/80 leading-relaxed">
               Every dessert we create carries the warmth of home, the care of handcrafted preparation, and the joy of sharing sweet moments with loved ones. We believe that desserts are more than just treats—they're memories in the making.
             </p>
-            <p className="font-sans text-lg text-foreground/80 leading-relaxed">
+            <p className="font-sans text-lg text-[#5F3F1B]/80 leading-relaxed">
               From our family to yours, each cake, pastry, and cookie is made with the finest ingredients and a whole lot of love. We're committed to creating an experience that feels personal, welcoming, and unforgettably delicious.
             </p>
           </div>
@@ -31,9 +31,9 @@ export default function About() {
       </section>
 
       {/* Values Section */}
-      <section className="py-20 bg-background">
+      <section className="py-20 bg-[#F0F7F4]">
         <div className="container">
-          <h2 className="font-serif text-4xl font-bold text-foreground text-center mb-16 fade-in">
+          <h2 className="font-serif text-4xl font-bold text-[#5F3F1B] text-center mb-16 fade-in">
             Our Values
           </h2>
 
@@ -66,13 +66,13 @@ export default function About() {
             ].map((value, idx) => (
               <div
                 key={idx}
-                className="fade-in-up p-6 rounded-xl border border-border hover:border-accent hover:bg-foreground/5 transition-all"
+                className="fade-in-up p-6 rounded-xl border border-[#D4E8E0] hover:border-[#C8D9D3] hover:bg-[#E8F3ED] transition-all"
                 style={{ animationDelay: `${idx * 50}ms` }}
               >
-                <h3 className="font-serif text-xl font-semibold text-foreground mb-3">
+                <h3 className="font-serif text-xl font-semibold text-[#5F3F1B] mb-3">
                   {value.title}
                 </h3>
-                <p className="font-sans text-foreground/70">
+                <p className="font-sans text-[#5F3F1B]/70">
                   {value.description}
                 </p>
               </div>
@@ -82,9 +82,9 @@ export default function About() {
       </section>
 
       {/* Team Section */}
-      <section className="py-20 bg-foreground/5">
+      <section className="py-20 bg-[#E8F3ED]">
         <div className="container">
-          <h2 className="font-serif text-4xl font-bold text-foreground text-center mb-16 fade-in">
+          <h2 className="font-serif text-4xl font-bold text-[#5F3F1B] text-center mb-16 fade-in">
             Meet Our Team
           </h2>
 
@@ -114,13 +114,13 @@ export default function About() {
                 <div className="w-32 h-32 mx-auto mb-4 rounded-full bg-gradient-to-br from-accent/30 to-muted flex items-center justify-center">
                   <span className="text-4xl">👨‍🍳</span>
                 </div>
-                <h3 className="font-serif text-xl font-semibold text-foreground mb-1">
+                <h3 className="font-serif text-xl font-semibold text-[#5F3F1B] mb-1">
                   {member.name}
                 </h3>
-                <p className="font-sans text-sm text-accent font-semibold mb-3">
+                <p className="font-sans text-sm text-[#C8D9D3] font-semibold mb-3">
                   {member.role}
                 </p>
-                <p className="font-sans text-foreground/70">
+                <p className="font-sans text-[#5F3F1B]/70">
                   {member.bio}
                 </p>
               </div>

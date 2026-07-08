@@ -76,25 +76,25 @@ export default function CustomCakes() {
   return (
     <div className="w-full">
       {/* Header */}
-      <section className="py-16 bg-background">
+      <section className="py-16 bg-[#F0F7F4]">
         <div className="container text-center fade-in">
-          <h1 className="font-serif text-5xl md:text-6xl font-bold text-foreground mb-4">
+          <h1 className="font-serif text-5xl md:text-6xl font-bold text-[#5F3F1B] mb-4">
             Custom Cakes
           </h1>
-          <p className="font-sans text-lg text-foreground/70 max-w-2xl mx-auto">
+          <p className="font-sans text-lg text-[#5F3F1B]/70 max-w-2xl mx-auto">
             Create your perfect dessert. Tell us your vision, and we'll bring it to life.
           </p>
         </div>
       </section>
 
       {/* Form Section */}
-      <section className="py-20 bg-foreground/5">
+      <section className="py-20 bg-[#E8F3ED]">
         <div className="container max-w-2xl fade-in-up">
           <form onSubmit={handleSubmit} className="space-y-6">
             {/* Name and Email */}
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div>
-                <label className="block font-sans text-sm font-semibold text-foreground mb-2">
+                <label className="block font-sans text-sm font-semibold text-[#5F3F1B] mb-2">
                   Your Name *
                 </label>
                 <input
@@ -103,12 +103,12 @@ export default function CustomCakes() {
                   value={formData.name}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-3 rounded-lg border border-border bg-background font-sans focus:outline-none focus:ring-2 focus:ring-accent"
+                  className="w-full px-4 py-3 rounded-lg border border-[#D4E8E0] bg-[#F0F7F4] font-sans focus:outline-none focus:ring-2 focus:ring-[#C8D9D3]"
                   placeholder="Jane Doe"
                 />
               </div>
               <div>
-                <label className="block font-sans text-sm font-semibold text-foreground mb-2">
+                <label className="block font-sans text-sm font-semibold text-[#5F3F1B] mb-2">
                   Email *
                 </label>
                 <input
@@ -117,7 +117,7 @@ export default function CustomCakes() {
                   value={formData.email}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-3 rounded-lg border border-border bg-background font-sans focus:outline-none focus:ring-2 focus:ring-accent"
+                  className="w-full px-4 py-3 rounded-lg border border-[#D4E8E0] bg-[#F0F7F4] font-sans focus:outline-none focus:ring-2 focus:ring-[#C8D9D3]"
                   placeholder="jane@example.com"
                 />
               </div>
@@ -126,7 +126,7 @@ export default function CustomCakes() {
             {/* Phone and Occasion */}
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div>
-                <label className="block font-sans text-sm font-semibold text-foreground mb-2">
+                <label className="block font-sans text-sm font-semibold text-[#5F3F1B] mb-2">
                   Phone Number *
                 </label>
                 <input
@@ -135,12 +135,12 @@ export default function CustomCakes() {
                   value={formData.phone}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-3 rounded-lg border border-border bg-background font-sans focus:outline-none focus:ring-2 focus:ring-accent"
+                  className="w-full px-4 py-3 rounded-lg border border-[#D4E8E0] bg-[#F0F7F4] font-sans focus:outline-none focus:ring-2 focus:ring-[#C8D9D3]"
                   placeholder="(555) 123-4567"
                 />
               </div>
               <div>
-                <label className="block font-sans text-sm font-semibold text-foreground mb-2">
+                <label className="block font-sans text-sm font-semibold text-[#5F3F1B] mb-2">
                   Occasion *
                 </label>
                 <select
@@ -148,7 +148,7 @@ export default function CustomCakes() {
                   value={formData.occasion}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-3 rounded-lg border border-border bg-background font-sans focus:outline-none focus:ring-2 focus:ring-accent"
+                  className="w-full px-4 py-3 rounded-lg border border-[#D4E8E0] bg-[#F0F7F4] font-sans focus:outline-none focus:ring-2 focus:ring-[#C8D9D3]"
                 >
                   <option value="">Select an occasion</option>
                   <option value="birthday">Birthday</option>
@@ -164,7 +164,7 @@ export default function CustomCakes() {
             {/* Cake Size and Flavor */}
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div>
-                <label className="block font-sans text-sm font-semibold text-foreground mb-2">
+                <label className="block font-sans text-sm font-semibold text-[#5F3F1B] mb-2">
                   Cake Size *
                 </label>
                 <select
@@ -172,7 +172,7 @@ export default function CustomCakes() {
                   value={formData.cakeSize}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-3 rounded-lg border border-border bg-background font-sans focus:outline-none focus:ring-2 focus:ring-accent"
+                  className="w-full px-4 py-3 rounded-lg border border-[#D4E8E0] bg-[#F0F7F4] font-sans focus:outline-none focus:ring-2 focus:ring-[#C8D9D3]"
                 >
                   <option value="">Select size</option>
                   <option value="6-inch">6 inch (4-6 servings)</option>
@@ -182,7 +182,7 @@ export default function CustomCakes() {
                 </select>
               </div>
               <div>
-                <label className="block font-sans text-sm font-semibold text-foreground mb-2">
+                <label className="block font-sans text-sm font-semibold text-[#5F3F1B] mb-2">
                   Flavor *
                 </label>
                 <select
@@ -190,7 +190,7 @@ export default function CustomCakes() {
                   value={formData.flavor}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-3 rounded-lg border border-border bg-background font-sans focus:outline-none focus:ring-2 focus:ring-accent"
+                  className="w-full px-4 py-3 rounded-lg border border-[#D4E8E0] bg-[#F0F7F4] font-sans focus:outline-none focus:ring-2 focus:ring-[#C8D9D3]"
                 >
                   <option value="">Select flavor</option>
                   <option value="chocolate">Chocolate</option>
@@ -205,7 +205,7 @@ export default function CustomCakes() {
 
             {/* Preferred Date */}
             <div>
-              <label className="block font-sans text-sm font-semibold text-foreground mb-2">
+              <label className="block font-sans text-sm font-semibold text-[#5F3F1B] mb-2">
                 Preferred Delivery Date *
               </label>
               <input
@@ -214,13 +214,13 @@ export default function CustomCakes() {
                 value={formData.preferredDate}
                 onChange={handleChange}
                 required
-                className="w-full px-4 py-3 rounded-lg border border-border bg-background font-sans focus:outline-none focus:ring-2 focus:ring-accent"
+                className="w-full px-4 py-3 rounded-lg border border-[#D4E8E0] bg-[#F0F7F4] font-sans focus:outline-none focus:ring-2 focus:ring-[#C8D9D3]"
               />
             </div>
 
             {/* Custom Requests */}
             <div>
-              <label className="block font-sans text-sm font-semibold text-foreground mb-2">
+              <label className="block font-sans text-sm font-semibold text-[#5F3F1B] mb-2">
                 Custom Requests & Design Ideas
               </label>
               <textarea
@@ -228,17 +228,17 @@ export default function CustomCakes() {
                 value={formData.customRequests}
                 onChange={handleChange}
                 rows={5}
-                className="w-full px-4 py-3 rounded-lg border border-border bg-background font-sans focus:outline-none focus:ring-2 focus:ring-accent resize-none"
+                className="w-full px-4 py-3 rounded-lg border border-[#D4E8E0] bg-[#F0F7F4] font-sans focus:outline-none focus:ring-2 focus:ring-[#C8D9D3] resize-none"
                 placeholder="Tell us about your vision, colors, decorations, dietary requirements, etc."
               />
             </div>
 
             {/* Image Upload */}
             <div>
-              <label className="block font-sans text-sm font-semibold text-foreground mb-2">
+              <label className="block font-sans text-sm font-semibold text-[#5F3F1B] mb-2">
                 Inspiration Image (Optional)
               </label>
-              <div className="border-2 border-dashed border-border rounded-lg p-6 text-center hover:border-accent transition-colors cursor-pointer">
+              <div className="border-2 border-dashed border-[#D4E8E0] rounded-lg p-6 text-center hover:border-[#C8D9D3] transition-colors cursor-pointer">
                 <input
                   type="file"
                   accept="image/*"
@@ -250,12 +250,12 @@ export default function CustomCakes() {
                   {imagePreview ? (
                     <div className="space-y-3">
                       <img src={imagePreview} alt="Preview" className="max-h-48 mx-auto rounded-lg" />
-                      <p className="font-sans text-sm text-foreground/60">Click to change image</p>
+                      <p className="font-sans text-sm text-[#5F3F1B]/60">Click to change image</p>
                     </div>
                   ) : (
                     <div className="space-y-2">
-                      <p className="font-sans font-semibold text-foreground">Drop image here or click to upload</p>
-                      <p className="font-sans text-sm text-foreground/60">PNG, JPG up to 5MB</p>
+                      <p className="font-sans font-semibold text-[#5F3F1B]">Drop image here or click to upload</p>
+                      <p className="font-sans text-sm text-[#5F3F1B]/60">PNG, JPG up to 5MB</p>
                     </div>
                   )}
                 </label>
@@ -266,13 +266,13 @@ export default function CustomCakes() {
             <Button
               type="submit"
               disabled={isSubmitting}
-              className="w-full bg-accent hover:bg-accent/90 text-accent-foreground font-sans font-semibold py-3 rounded-lg hover-lift"
+              className="w-full bg-[#C8D9D3] hover:bg-[#C8D9D3]/90 text-white font-sans font-semibold py-3 rounded-lg hover-lift"
             >
               {isSubmitting ? 'Submitting...' : 'Submit Custom Cake Request'}
             </Button>
           </form>
 
-          <p className="font-sans text-sm text-foreground/60 text-center mt-6">
+          <p className="font-sans text-sm text-[#5F3F1B]/60 text-center mt-6">
             We typically respond within 24 hours. For urgent requests, please call us directly.
           </p>
         </div>

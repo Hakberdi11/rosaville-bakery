@@ -19,7 +19,7 @@ export default function Navigation() {
   ];
 
   return (
-    <nav className="sticky top-0 z-50 bg-[#F5EFE6]/95 backdrop-blur-sm border-b border-[#E6D2B9] shadow-sm">
+    <nav className="sticky top-0 z-50 bg-[#E8F3ED]/95 backdrop-blur-sm border-b border-[#D4E8E0] shadow-sm">
       <div className="container flex items-center justify-between h-16">
         {/* Logo */}
         <Link href="/" className="font-serif text-2xl font-bold text-[#5F3F1B] hover:text-[#B08F7A] transition-colors">
@@ -51,7 +51,7 @@ export default function Navigation() {
       {isOpen && (
         <div
           id="mobile-menu"
-          className="md:hidden border-t border-[#D9C8B8] bg-[#F5EFE6] animate-in fade-in slide-in-from-top-2 duration-200"
+          className="md:hidden border-t border-[#D9C8B8] bg-[#E8F3ED] animate-in fade-in slide-in-from-top-2 duration-200"
           role="navigation"
           aria-label="Mobile navigation"
         >
@@ -61,7 +61,7 @@ export default function Navigation() {
                 key={link.href}
                 href={link.href}
                 onClick={closeMenu}
-                className="block py-2 px-3 font-sans text-sm font-medium text-[#795138] hover:text-[#5F3F1B] hover:bg-[#E6D2B9] rounded-lg transition-colors"
+                className="block py-2 px-3 font-sans text-sm font-medium text-[#795138] hover:text-[#5F3F1B] hover:bg-[#D4E8E0] rounded-lg transition-colors"
               >
                 {link.label}
               </Link>
